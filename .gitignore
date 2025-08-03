@@ -1,0 +1,6 @@
+Binaries/
+Intermediate/
+obj/
+
+*.sln
+*.ubtplugin.csproj.props
