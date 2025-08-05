@@ -2,5 +2,7 @@ Binaries/
 Intermediate/
 obj/
 
+.vs/
 *.sln
 *.ubtplugin.csproj.props
+

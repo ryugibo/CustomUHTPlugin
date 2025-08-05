@@ -5,13 +5,13 @@ using EpicGames.UHT.Utils;
 
 namespace CustomUHTPlugin
 {
-	[UnrealHeaderTool]
+    [UnrealHeaderTool]
     class Exporter
-	{
-		[UhtExporter(Name = "CustomUHTPlugin", Description = "Custom UHT Text Plugin", Options = UhtExporterOptions.Default, ModuleName = "CustomUHTPlugin")]
-		private static void Generate(IUhtExportFactory Factory)
-		{
+    {
+        [UhtExporter(Name = "CustomUHTPlugin", Description = "Custom UHT Text Plugin", Options = UhtExporterOptions.Default, ModuleName = "CustomUHTPlugin")]
+        private static void Generate(IUhtExportFactory Factory)
+        {
             Factory.Session.LogInfo("CustomUHTPlugin::Generate called!!");
-		}
-	}
+        }
+    }
 }
